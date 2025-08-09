@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Auto redirect fallback if JS is off -->
+  <meta http-equiv="refresh" content="0; url=https://linktr.ee/YOUR_LINKTREE" />
+  <!-- Keep this page out of search results -->
+  <meta name="robots" content="noindex,nofollow" />
+  <script>
+    (function () {
+      var target = "https://linktr.ee/YOUR_LINKTREE";
+      // Optional: preserve query string and hash if you ever use UTM tags etc.
+      if (window.location.search) {
+        target += (target.indexOf("?") === -1 ? "?" : "&") + window.location.search.substring(1);
+      }
+      if (window.location.hash) {
+        target += window.location.hash;
+      }
+      // Replace so the back button doesn't land on the intermediate page
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting… If nothing happens, <a href="https://linktr.ee/magnagaea">tap here</a>.</p>
+</body>
+</html>
